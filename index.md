@@ -18,7 +18,7 @@ title: Home
 
 ### <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">E-Stitch</a>
 
-**K. Gupta\***, M. Bowers\*, and A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT symposium on Principles of programming languages (2027).
+**K. Gupta\***, M. Bowers\*, A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT symposium on Principles of programming languages (2027).
 
 <p>
     <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">
@@ -45,9 +45,24 @@ existing methods that handle equivalences.
 
 We discover that many black-box models of RNA splicing are incorporating information about the reading frame, a different stage in the gene expression process, not available to the splicing machinery. We develop several metrics to quantify the extent of this confound, and confirm that it harms performance in real, off-distribution, data.
 
+### <a href="https://arxiv.org/abs/2501.02825" style="text-decoration: none; color: inherit;">Randomly Sampled Languages for LLM ICL Evaluation</a>
+
+**K. Gupta**, K. Sanders, A. Solar-Lezama. *"Randomly Sampled Language Reasoning Problems Elucidate Limitations of In-Context Learning."* International Conference on Neuro-symbolic Systems (2026).
+
+<p>
+    <a href="https://arxiv.org/abs/2501.02825" style="text-decoration: none; color: inherit;">
+        <img alt="TODO" src="{{ site.baseurl }}/resources/2026-12-04/sequence_completion_vs_transducer.png"
+            style="max-width: 100%; height: auto;">
+    </a>
+</p>
+
+We demonstrate that even relatively sophisticated LLMs in a pure-ICL setting perform poorly on next-token-prediction tasks
+involving randomly sampled regular languages, when not given the structure of the language. We conclude that LLMs' impressive
+capabalities lie somewhere other than a generalized ability to pick up on patterns in sequences.
+
 ### <a href="https://openreview.net/pdf?id=yfBs0GQxx9" style="text-decoration: none; color: inherit;">Sparling</a>
 
-**K. Gupta**, O. Bastani, and A. Solar-Lezama. *"Sparling: End-to-End Spatial Concept Learning via Extremely Sparse Activations."* The Fourteenth International Conference on Learning Representations (2026).
+**K. Gupta**, O. Bastani, A. Solar-Lezama. *"Sparling: End-to-End Spatial Concept Learning via Extremely Sparse Activations."* The Fourteenth International Conference on Learning Representations (2026).
 
 <p>
     <a href="https://openreview.net/pdf?id=yfBs0GQxx9" style="text-decoration: none; color: inherit;">
