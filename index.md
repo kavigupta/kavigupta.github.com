@@ -14,11 +14,11 @@ title: Home
     </p>
 </div>
 
-## Recent Publications
+## Recent Papers
 
 ### <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">E-Stitch</a>
 
-**K. Gupta\***, M. Bowers\*, and A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT symposium on Principles of programming languages. (2027).
+**K. Gupta\***, M. Bowers\*, and A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT symposium on Principles of programming languages (2027).
 
 <p>
     <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">
@@ -31,6 +31,19 @@ We remove one of the key limitations of top-down library learning by introducing
 that can efficiently learn abstractions in corpora of programs even when the programs are not syntactically similar,
 by using e-graphs to represent equivalences over programs, and demonstrate that E-Stitch is far more scalable than
 existing methods that handle equivalences.
+
+### <a href="https://www.biorxiv.org/content/10.64898/2026.11.03.763976v1" style="text-decoration: none; color: inherit;">Frame Alignment Confound (Preprint)</a>
+
+**K. Gupta**, B. Wang, P. A. Sharp, C. B. Burge, A. Solar-Lezama. *"Neural RNA splicing models rely on reading frame information unavailable to the splicing machinery."* BioRxiv (2026).
+
+<p>
+    <a href="https://www.biorxiv.org/content/10.64898/2026.11.03.763976v1" style="text-decoration: none; color: inherit;">
+        <img alt="TODO" src="{{ site.baseurl }}/resources/2026-12-04/in-silico-deletion-wide.png"
+            style="max-width: 100%; height: auto;">
+    </a>
+</p>
+
+We discover that many black-box models of RNA splicing are incorporating information about the reading frame, a different stage in the gene expression process, not available to the splicing machinery. We develop several metrics to quantify the extent of this confound, and confirm that it harms performance in real, off-distribution, data.
 
 ### <a href="https://openreview.net/pdf?id=yfBs0GQxx9" style="text-decoration: none; color: inherit;">Sparling</a>
 
