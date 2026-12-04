@@ -18,11 +18,11 @@ title: Home
 
 ### <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">E-Stitch</a>
 
-**K. Gupta\***, M. Bowers\*, A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT symposium on Principles of programming languages (2027).
+**K. Gupta\***, M. Bowers\*, A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT symposium on Principles of Programming Languages (2027). [First two authors contributed equally.]
 
 <p>
     <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">
-        <img alt="TODO" src="{{ site.baseurl }}/resources/2026-12-04/intro-molecules.png"
+        <img alt="E-Stitch figure" src="{{ site.baseurl }}/resources/2026-12-04/intro-molecules.png"
             style="max-width: 100%; height: auto;">
     </a>
 </p>
@@ -38,7 +38,7 @@ existing methods that handle equivalences.
 
 <p>
     <a href="https://www.biorxiv.org/content/10.64898/2026.11.03.763976v1" style="text-decoration: none; color: inherit;">
-        <img alt="TODO" src="{{ site.baseurl }}/resources/2026-12-04/in-silico-deletion-wide.png"
+        <img alt="Frame Alignment Confound figure" src="{{ site.baseurl }}/resources/2026-12-04/in-silico-deletion-wide.png"
             style="max-width: 100%; height: auto;">
     </a>
 </p>
@@ -51,7 +51,7 @@ We discover that many black-box models of RNA splicing are incorporating informa
 
 <p>
     <a href="https://arxiv.org/abs/2501.02825" style="text-decoration: none; color: inherit;">
-        <img alt="TODO" src="{{ site.baseurl }}/resources/2026-12-04/sequence_completion_vs_transducer.png"
+        <img alt="Randomly sampled languages in LLM ICL results figure" src="{{ site.baseurl }}/resources/2026-12-04/sequence_completion_vs_transducer.png"
             style="max-width: 100%; height: auto;">
     </a>
 </p>
@@ -77,7 +77,7 @@ a latent variable
 
 ### <a href="https://link.springer.com/article/10.1186/s13059-023-03162-x" style="text-decoration: none; color: inherit;">Sparse Adjusted Motifs</a>
 
-**K. Gupta**, C. Yang, K. McCue, O. Bastani, P. A. Sharp, C. B. Burge, and A. Solar-Lezama. *"Improved modeling of RNA-binding protein motifs in an interpretable neural model of RNA splicing."* Genome Biology 25.1 (2024): 23.
+**K. Gupta**, C. Yang, K. McCue, O. Bastani, P. A. Sharp, C. B. Burge, A. Solar-Lezama. *"Improved modeling of RNA-binding protein motifs in an interpretable neural model of RNA splicing."* Genome Biology 25.1 (2024): 23.
 
 <p>
     <a href="https://link.springer.com/article/10.1186/s13059-023-03162-x" style="text-decoration: none; color: inherit;">
