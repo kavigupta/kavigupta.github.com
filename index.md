@@ -16,6 +16,22 @@ title: Home
 
 ## Recent Publications
 
+### <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">E-Stitch</a>
+
+**K. Gupta\***, M. Bowers\*, and A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT symposium on Principles of programming languages. (2027).
+
+<p>
+    <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">
+        <img alt="TODO" src="{{ site.baseurl }}/resources/2026-12-04/intro-molecules.png"
+            style="max-width: 100%; height: auto;">
+    </a>
+</p>
+
+We remove one of the key limitations of top-down library learning by introducing E-Stitch, an algorithm
+that can efficiently learn abstractions in corpora of programs even when the programs are not syntactically similar,
+by using e-graphs to represent equivalences over programs, and demonstrate that E-Stitch is far more scalable than
+existing methods that handle equivalences.
+
 ### <a href="https://openreview.net/pdf?id=yfBs0GQxx9" style="text-decoration: none; color: inherit;">Sparling</a>
 
 **K. Gupta**, O. Bastani, and A. Solar-Lezama. *"Sparling: End-to-End Spatial Concept Learning via Extremely Sparse Activations."* The Fourteenth International Conference on Learning Representations (2026).
