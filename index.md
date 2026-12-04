@@ -86,7 +86,7 @@ a latent variable.
     </a>
 </p>
 
-We introduce a new model of RNA splicing that refines predictions of RNA-protein binding, a known intermediate step variable in the splicing process, by training on end-to-end splicing data. We validate that our model is superior to an unadjusted one in prediction of the intermediate as well as a causal counterfactual prediction task.
+We introduce a new model of RNA splicing that refines predictions of RNA-protein binding, a known intermediate variable in the splicing process, by training on end-to-end splicing data. We validate that our model is superior to an unadjusted one in prediction of the intermediate as well as a causal counterfactual prediction task.
 
 
 ## Links
