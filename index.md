@@ -18,7 +18,7 @@ title: Home
 
 ### <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">E-Stitch</a>
 
-**K. Gupta\***, M. Bowers\*, A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT symposium on Principles of Programming Languages (2027). [First two authors contributed equally.]
+**K. Gupta\***, M. Bowers\*, A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (2027). [First two authors contributed equally.]
 
 <p>
     <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">
@@ -34,7 +34,7 @@ existing methods that handle equivalences.
 
 ### <a href="https://www.biorxiv.org/content/10.64898/2026.11.03.763976v1" style="text-decoration: none; color: inherit;">Frame Alignment Confound (Preprint)</a>
 
-**K. Gupta**, B. Wang, P. A. Sharp, C. B. Burge, A. Solar-Lezama. *"Neural RNA splicing models rely on reading frame information unavailable to the splicing machinery."* BioRxiv (2026).
+**K. Gupta**, B. Wang, P. A. Sharp, C. B. Burge, A. Solar-Lezama. *"Neural RNA splicing models rely on reading frame information unavailable to the splicing machinery."* bioRxiv (2026).
 
 <p>
     <a href="https://www.biorxiv.org/content/10.64898/2026.11.03.763976v1" style="text-decoration: none; color: inherit;">
@@ -43,7 +43,7 @@ existing methods that handle equivalences.
     </a>
 </p>
 
-We discover that many black-box models of RNA splicing are incorporating information about the reading frame, a different stage in the gene expression process, not available to the splicing machinery. We develop several metrics to quantify the extent of this confound, and confirm that it harms performance in real, off-distribution, data.
+We discover that many black-box models of RNA splicing are incorporating information about the reading frame, a different stage in the gene expression process, not available to the splicing machinery. We develop several metrics to quantify the extent of this confound, and confirm that it harms performance on real, off-distribution data.
 
 ### <a href="https://arxiv.org/abs/2501.02825" style="text-decoration: none; color: inherit;">Randomly Sampled Languages for LLM ICL Evaluation</a>
 
@@ -58,7 +58,7 @@ We discover that many black-box models of RNA splicing are incorporating informa
 
 We demonstrate that even relatively sophisticated LLMs in a pure-ICL setting perform poorly on next-token-prediction tasks
 involving randomly sampled regular languages, when not given the structure of the language. We conclude that LLMs' impressive
-capabalities lie somewhere other than a generalized ability to pick up on patterns in sequences.
+capabilities lie somewhere other than a generalized ability to pick up on patterns in sequences.
 
 ### <a href="https://openreview.net/pdf?id=yfBs0GQxx9" style="text-decoration: none; color: inherit;">Sparling</a>
 
@@ -73,7 +73,7 @@ capabalities lie somewhere other than a generalized ability to pick up on patter
 
 We prove it is possible to identify an extremely sparse intermediate latent variable with only end-to-end
 supervision, and introduce Sparling, an extreme activation sparsity layer and optimization algorithm that can learn such
-a latent variable
+a latent variable.
 
 ### <a href="https://link.springer.com/article/10.1186/s13059-023-03162-x" style="text-decoration: none; color: inherit;">Sparse Adjusted Motifs</a>
 
@@ -86,7 +86,7 @@ a latent variable
     </a>
 </p>
 
-We introduce a new model of RNA splicing refines predictions of rna-protein binding, a known intermediate step variable in the splicing process, by training on end-to-end splicing data. We validate that our model is superior to an unadjusted one in prediction of the intermediate as well as a causal counterfactual prediction task.
+We introduce a new model of RNA splicing that refines predictions of RNA-protein binding, a known intermediate step variable in the splicing process, by training on end-to-end splicing data. We validate that our model is superior to an unadjusted one in prediction of the intermediate as well as a causal counterfactual prediction task.
 
 
 ## Links
