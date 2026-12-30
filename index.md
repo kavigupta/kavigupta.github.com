@@ -16,12 +16,12 @@ title: Home
 
 ## Recent Papers
 
-### <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">E-Stitch</a>
+### <a href="{{ site.baseurl }}/estitch/" style="text-decoration: none; color: inherit;">E-Stitch</a>
 
 **K. Gupta\***, M. Bowers\*, A. Solar-Lezama. *"E-Stitch: Top-Down Library Learning with E-Graphs."* Proceedings of the ACM SIGPLAN-SIGACT Symposium on Principles of Programming Languages (2027). [First two authors contributed equally.]
 
 <p>
-    <a href="{{ site.baseurl }}/resources/2026-12-04/camera-ready-2026-11-30-2142-full.pdf" style="text-decoration: none; color: inherit;">
+    <a href="{{ site.baseurl }}/estitch/" style="text-decoration: none; color: inherit;">
         <img alt="E-Stitch figure" src="{{ site.baseurl }}/resources/2026-12-04/intro-molecules.png"
             style="max-width: 100%; height: auto;">
     </a>
