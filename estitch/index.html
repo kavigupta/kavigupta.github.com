@@ -56,19 +56,19 @@ existing methods that handle equivalences.</p>
 <p>We also distribute a <a href="https://pypi.org/project/estitch/">python package</a> that wraps the <a href="https://github.com/mlb2251/estitch">rust library</a>, allowing you to easily use it in python programs. Install by running</p>
 <pre><code>pip install estitch</code></pre>
 <p>Usage is simple, just provide programs and rules as such:</p>
-<pre><code>import estitch
+<pre><code><span class="py-keyword">import</span> estitch
 
-result = estitch.compress(
-    [&quot;(f (* 2 a))&quot;, &quot;(g (* b 2))&quot;, &quot;(h (+ c c))&quot;, &quot;(k (* 2 (+ d e)))&quot;],
+result = estitch.<span class="py-call">compress</span>(
+    [<span class="py-string">&quot;(f (* 2 a))&quot;</span>, <span class="py-string">&quot;(g (* b 2))&quot;</span>, <span class="py-string">&quot;(h (+ c c))&quot;</span>, <span class="py-string">&quot;(k (* 2 (+ d e)))&quot;</span>],
     rules=[
-        &quot;commute: (* ?x ?y) &lt;=&gt; (* ?y ?x)&quot;,
-        &quot;double: (* ?x 2) &lt;=&gt; (+ ?x ?x)&quot;,
+        <span class="py-string">&quot;commute: (* ?x ?y) &lt;=&gt; (* ?y ?x)&quot;</span>,
+        <span class="py-string">&quot;double: (* ?x 2) &lt;=&gt; (+ ?x ?x)&quot;</span>,
     ],
-    search=&quot;best-first&quot;,
-    num_abstractions=1,
+    search=<span class="py-string">&quot;best-first&quot;</span>,
+    num_abstractions=<span class="py-number">1</span>,
 )
-print(result[&quot;library&quot;][0][&quot;pattern&quot;])
-print(&quot;\n&quot;.join(result[&quot;rewritten_programs&quot;]))</code></pre>
+<span class="py-call">print</span>(result[<span class="py-string">&quot;library&quot;</span>][<span class="py-number">0</span>][<span class="py-string">&quot;pattern&quot;</span>])
+<span class="py-call">print</span>(<span class="py-string">&quot;\n&quot;</span>.<span class="py-call">join</span>(result[<span class="py-string">&quot;rewritten_programs&quot;</span>]))</code></pre>
 </section>
 
 <section>
